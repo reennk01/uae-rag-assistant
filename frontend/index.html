@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UAE Law Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header class="header">
+            <div class="brand">
+                <div class="logo">⚖</div>
+                <div>
+                    <h2>UAE Law Assistant</h2>
+                    <p>Your local legal information assistant</p>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <span class="status">● Local AI</span>
+                <button id="new-chat">+ New Chat</button>
+            </div>
+        </header>
+
+        <main class="chat-area">
+
+            <section class="welcome">
+                <div class="welcome-icon">⚖</div>
+
+                <h1>How can I help you?</h1>
+
+                <p>
+                    Ask questions about UAE law-related information.
+                    I'll search the available records and help you understand them.
+                </p>
+
+                <div class="suggestions">
+
+                    <button onclick="useSuggestion('What documents does a foreign visitor need to enter the UAE?')">
+                        <span>📄</span>
+                        <div>
+                            <strong>Entry requirements</strong>
+                            <small>Passports, visas and entry</small>
+                        </div>
+                    </button>
+
+                    <button onclick="useSuggestion('What are the requirements for a UAE residence permit?')">
+                        <span>🏠</span>
+                        <div>
+                            <strong>Residence permits</strong>
+                            <small>Residency-related questions</small>
+                        </div>
+                    </button>
+
+                    <button onclick="useSuggestion('What should I do if I lose my passport in the UAE?')">
+                        <span>🛂</span>
+                        <div>
+                            <strong>Passport information</strong>
+                            <small>Lost or damaged passports</small>
+                        </div>
+                    </button>
+
+                    <button onclick="useSuggestion('Explain a UAE law provision in simple words.')">
+                        <span>📚</span>
+                        <div>
+                            <strong>Understand the law</strong>
+                            <small>Ask for simple explanations</small>
+                        </div>
+                    </button>
+
+                </div>
+            </section>
+
+            <section id="messages" class="messages"></section>
+
+        </main>
+
+        <footer class="input-area">
+
+            <form id="chat-form">
+                <textarea
+                    id="question"
+                    placeholder="Ask anything about UAE law..."
+                    rows="1"
+                    required
+                ></textarea>
+
+                <button type="submit" id="send-button">↑</button>
+            </form>
+
+            <p>
+                Educational demonstration only · Not a substitute for professional legal advice
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
